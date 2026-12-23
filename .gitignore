@@ -1,0 +1,15 @@
+# Dossier des fichiers partages
+partage/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Fichiers temporaires d'ecriture atomique
+.tmp_*
+
+# Cles locales sensibles
+secret.key
